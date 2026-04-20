@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Cabos | Paraíso en el Pacífico | Cristopher Yael</title>
+    <style>
+        :root { --azul-mar: #2980b9; --arena: #f1c40f; --blanco-nieve: #ffffff; }
+        body { font-family: 'Segoe UI', sans-serif; background: #fdfdfd; margin: 0; color: #444; }
+        
+        header { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://upload.wikimedia.org/wikipedia/commons/e/e0/El_Arco_de_Cabo_San_Lucas.jpg'); background-size: cover; background-position: center; color: white; padding: 120px 20px; text-align: center; }
+        
+        nav { background: var(--azul-mar); position: sticky; top: 0; display: flex; justify-content: center; padding: 15px 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        nav a { color: white; text-decoration: none; padding: 0 20px; font-weight: bold; text-transform: uppercase; font-size: 0.9rem; }
+        
+        main { max-width: 950px; margin: 40px auto; }
+        section { background: white; padding: 40px; margin-bottom: 30px; border-radius: 15px; border-left: 8px solid var(--azul-mar); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        
+        h2 { color: var(--azul-mar); margin-top: 0; font-size: 2rem; }
+        .img-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 25px; }
+        .img-grid img { width: 100%; height: 280px; object-fit: cover; border-radius: 12px; transition: 0.4s; }
+        .img-grid img:hover { transform: scale(1.03); box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+        
+        footer { text-align: center; padding: 40px; background: #2c3e50; color: white; border-radius: 15px 15px 0 0; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>LOS CABOS, B.C.S.</h1>
+    <p>Donde el Desierto se encuentra con el Mar</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#info">Información</a>
+    <a href="#naturaleza">Naturaleza</a>
+    <a href="#turismo">Turismo</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<main>
+    <section id="inicio">
+        <h2>Bienvenido a Los Cabos</h2>
+        <p>Ubicado en el extremo sur de la península de Baja California, Los Cabos es un destino de clase mundial que combina paisajes desérticos únicos, campos de golf de prestigio y aguas cristalinas donde se encuentra el Mar de Cortés con el Océano Pacífico.</p>
+        <div class="img-grid">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Cabo_San_Lucas_Marina.jpg/800px-Cabo_San_Lucas_Marina.jpg" alt="Marina de Cabo San Lucas">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Playa_del_Amor_Los_Cabos.jpg/800px-Playa_del_Amor_Los_Cabos.jpg" alt="Playa del Amor">
+        </div>
+    </section>
+
+    <section id="info">
+        <h2>Un Destino Dual</h2>
+        <p>El municipio comprende principalmente dos ciudades: **Cabo San Lucas**, famosa por su vibrante vida nocturna y su icónica marina, y **San José del Cabo**, que conserva el encanto colonial con su distrito histórico y su plaza principal llena de arte y cultura.</p>
+        <div class="img-grid">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/San_Jose_del_Cabo_Church.jpg/800px-San_Jose_del_Cabo_Church.jpg" alt="Iglesia de San José del Cabo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Cabo_San_Lucas_coast.jpg/800px-Cabo_San_Lucas_coast.jpg" alt="Costa de Cabo San Lucas">
+        </div>
+    </section>
+
+    <section id="naturaleza">
+        <h2>Biodiversidad Marina</h2>
+        <p>El Mar de Cortés, descrito por Jacques Cousteau como "el acuario del mundo", es hogar de una vida marina extraordinaria. Los Cabos es uno de los mejores lugares para el avistamiento de ballenas jorobadas, el nado con tiburón ballena y el buceo en arrecifes de coral llenos de color.</p>
+        <div class="img-grid">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Whale_watching_Cabo.jpg/800px-Whale_watching_Cabo.jpg" alt="Avistamiento de ballenas">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Baja_California_Sur_beach.jpg/800px-Baja_California_Sur_beach.jpg" alt="Playa de Baja California Sur">
+        </div>
+    </section>
+
+    <section id="turismo">
+        <h2>Turismo y Aventura</h2>
+        <p>Más allá de las playas, Los Cabos ofrece experiencias de aventura inolvidables. Desde recorrer senderos en cuatrimoto a través del desierto, practicar surf en las olas del Pacífico, hasta disfrutar de una gastronomía gourmet que combina lo mejor del mar y la tierra de la península.</p>
+        <div class="img-grid">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Cabo_San_Lucas_arch_view.jpg/800px-Cabo_San_Lucas_arch_view.jpg" alt="Vista del Arco">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Cabo_desert_adventure.jpg/800px-Cabo_desert_adventure.jpg" alt="Desierto de Baja California">
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2>Galería</h2>
+        <div class="img-grid">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Los_Cabos_sunset.jpg/800px-Los_Cabos_sunset.jpg" alt="Atardecer en Los Cabos">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Cabo_San_Lucas_resort.jpg/800px-Cabo_San_Lucas_resort.jpg" alt="Resorts de lujo">
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Visita el Paraíso</h2>
+        <p>Los Cabos es la combinación perfecta de lujo, naturaleza salvaje y hospitalidad mexicana. Ven a descubrir por qué es uno de los destinos más codiciados del mundo.</p>
+        <div class="img-grid">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Baja_California_Sur_landscape.jpg/800px-Baja_California_Sur_landscape.jpg" alt="Paisaje de BCS">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Cabo_San_Lucas_boat.jpg/800px-Cabo_San_Lucas_boat.jpg" alt="Barcos en Los Cabos">
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Proyecto Final de Desarrollo Web - 2026</p>
+    <p><strong>Bobadilla De Jesús Cristopher Yael</strong></p>
+    <p>Los Cabos, Baja California Sur.</p>
+</footer>
+
+<script>
+    document.querySelectorAll('nav a').forEach(a => {
+        a.addEventListener('click', e => {
+            e.preventDefault();
+            document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+</script>
+
+</body>
+</html>
